@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="935" height="147" viewBox="0 0 935 147" role="img" aria-labelledby="title desc">
 <title id="title">DOKL57’s GitHub contribution calendar</title>
-<desc id="desc">A woolly mammoth tosses tiles into their dates. 311 GitHub contributions on 62 days from Dec 6, 2025 through Dec 5, 2026.</desc>
+<desc id="desc">A woolly mammoth tosses tiles into their dates. 311 GitHub contributions on 62 days from Dec 7, 2025 through Dec 6, 2026.</desc>
 <style>
 :root{--empty:#e7eae6;--low:#c3d7ca;--mid:#90b6a2;--high:#629981;--max:#316c57;--mammoth:#795543;--fur:#ac8267;--tusk:#f7e5cb;--ink:#515c58;--surface:#fafbf8}
 @media(prefers-color-scheme:dark){:root{--empty:#263137;--low:#3a514c;--mid:#507969;--high:#73a78f;--max:#9acdb4;--mammoth:#b88d71;--fur:#795543;--tusk:#ffedd2;--ink:#a3b0ac;--surface:#191f24}}
@@ -9,7 +9,13 @@
 text{font-family:Consolas,monospace;font-size:10px;fill:var(--ink)}
 .level-0{fill:var(--empty)}.level-1{fill:var(--low)}.level-2{fill:var(--mid)}.level-3{fill:var(--high)}.level-4{fill:var(--max)}
 </style>
-<text x="67" y="15">Dec</text><text x="131" y="15">Jan</text><text x="211" y="15">Feb</text><text x="275" y="15">Mar</text><text x="339" y="15">Apr</text><text x="403" y="15">May</text><text x="483" y="15">Jun</text><text x="547" y="15">Jul</text><text x="611" y="15">Aug</text><text x="691" y="15">Sep</text><text x="755" y="15">Oct</text><text x="835" y="15">Nov</text><text x="899" y="15">Dec</text><text x="62" y="50" text-anchor="end" font-size="9">Mon</text><text x="62" y="82" text-anchor="end" font-size="9">Wed</text><text x="62" y="114" text-anchor="end" font-size="9">Fri</text>
+<text x="67" y="15">Dec</text><text x="115" y="15">Jan</text><text x="195" y="15">Feb</text><text x="259" y="15">Mar</text><text x="323" y="15">Apr</text><text x="387" y="15">May</text><text x="467" y="15">Jun</text><text x="531" y="15">Jul</text><text x="595" y="15">Aug</text><text x="675" y="15">Sep</text><text x="739" y="15">Oct</text><text x="819" y="15">Nov</text><text x="883" y="15">Dec</text><text x="62" y="50" text-anchor="end" font-size="9">Mon</text><text x="62" y="82" text-anchor="end" font-size="9">Wed</text><text x="62" y="114" text-anchor="end" font-size="9">Fri</text>
+<rect x="67" y="25" width="12" height="12" rx="2" class="level-0" />
+<rect x="67" y="41" width="12" height="12" rx="2" class="level-0" />
+<rect x="67" y="57" width="12" height="12" rx="2" class="level-0" />
+<rect x="67" y="73" width="12" height="12" rx="2" class="level-0" />
+<rect x="67" y="89" width="12" height="12" rx="2" class="level-0" />
+<rect x="67" y="105" width="12" height="12" rx="2" class="level-0" />
 <rect x="67" y="121" width="12" height="12" rx="2" class="level-0" />
 <rect x="83" y="25" width="12" height="12" rx="2" class="level-0" />
 <rect x="83" y="41" width="12" height="12" rx="2" class="level-0" />
@@ -369,75 +375,69 @@ text{font-family:Consolas,monospace;font-size:10px;fill:var(--ink)}
 <rect x="883" y="105" width="12" height="12" rx="2" class="level-0" />
 <rect x="883" y="121" width="12" height="12" rx="2" class="level-0" />
 <rect x="899" y="25" width="12" height="12" rx="2" class="level-0" />
-<rect x="899" y="41" width="12" height="12" rx="2" class="level-0" />
-<rect x="899" y="57" width="12" height="12" rx="2" class="level-0" />
-<rect x="899" y="73" width="12" height="12" rx="2" class="level-0" />
-<rect x="899" y="89" width="12" height="12" rx="2" class="level-0" />
-<rect x="899" y="105" width="12" height="12" rx="2" class="level-0" />
-<rect x="899" y="121" width="12" height="12" rx="2" class="level-0" />
 <g class="still" display="none">
-<rect x="99" y="25" width="12" height="12" rx="2" class="level-1" data-date="2025-12-14"/>
-<rect x="99" y="41" width="12" height="12" rx="2" class="level-1" data-date="2025-12-15"/>
-<rect x="99" y="121" width="12" height="12" rx="2" class="level-2" data-date="2025-12-20"/>
-<rect x="115" y="25" width="12" height="12" rx="2" class="level-2" data-date="2025-12-21"/>
-<rect x="115" y="105" width="12" height="12" rx="2" class="level-1" data-date="2025-12-26"/>
-<rect x="131" y="25" width="12" height="12" rx="2" class="level-1" data-date="2025-12-28"/>
-<rect x="131" y="89" width="12" height="12" rx="2" class="level-1" data-date="2026-01-01"/>
-<rect x="147" y="105" width="12" height="12" rx="2" class="level-2" data-date="2026-01-09"/>
-<rect x="195" y="121" width="12" height="12" rx="2" class="level-1" data-date="2026-01-31"/>
-<rect x="243" y="41" width="12" height="12" rx="2" class="level-1" data-date="2026-02-16"/>
-<rect x="259" y="89" width="12" height="12" rx="2" class="level-1" data-date="2026-02-26"/>
-<rect x="275" y="41" width="12" height="12" rx="2" class="level-1" data-date="2026-03-02"/>
-<rect x="291" y="25" width="12" height="12" rx="2" class="level-1" data-date="2026-03-08"/>
-<rect x="291" y="89" width="12" height="12" rx="2" class="level-2" data-date="2026-03-12"/>
-<rect x="291" y="105" width="12" height="12" rx="2" class="level-4" data-date="2026-03-13"/>
-<rect x="291" y="121" width="12" height="12" rx="2" class="level-4" data-date="2026-03-14"/>
-<rect x="307" y="25" width="12" height="12" rx="2" class="level-2" data-date="2026-03-15"/>
-<rect x="323" y="25" width="12" height="12" rx="2" class="level-1" data-date="2026-03-22"/>
-<rect x="339" y="25" width="12" height="12" rx="2" class="level-1" data-date="2026-03-29"/>
-<rect x="355" y="89" width="12" height="12" rx="2" class="level-2" data-date="2026-04-09"/>
-<rect x="355" y="105" width="12" height="12" rx="2" class="level-3" data-date="2026-04-10"/>
-<rect x="355" y="121" width="12" height="12" rx="2" class="level-3" data-date="2026-04-11"/>
-<rect x="371" y="25" width="12" height="12" rx="2" class="level-2" data-date="2026-04-12"/>
-<rect x="371" y="41" width="12" height="12" rx="2" class="level-4" data-date="2026-04-13"/>
-<rect x="371" y="57" width="12" height="12" rx="2" class="level-2" data-date="2026-04-14"/>
-<rect x="371" y="73" width="12" height="12" rx="2" class="level-1" data-date="2026-04-15"/>
-<rect x="371" y="89" width="12" height="12" rx="2" class="level-4" data-date="2026-04-16"/>
-<rect x="371" y="105" width="12" height="12" rx="2" class="level-2" data-date="2026-04-17"/>
-<rect x="371" y="121" width="12" height="12" rx="2" class="level-3" data-date="2026-04-18"/>
-<rect x="387" y="25" width="12" height="12" rx="2" class="level-3" data-date="2026-04-19"/>
-<rect x="387" y="73" width="12" height="12" rx="2" class="level-3" data-date="2026-04-22"/>
-<rect x="387" y="89" width="12" height="12" rx="2" class="level-2" data-date="2026-04-23"/>
-<rect x="387" y="105" width="12" height="12" rx="2" class="level-1" data-date="2026-04-24"/>
-<rect x="387" y="121" width="12" height="12" rx="2" class="level-3" data-date="2026-04-25"/>
-<rect x="403" y="73" width="12" height="12" rx="2" class="level-1" data-date="2026-04-29"/>
-<rect x="403" y="121" width="12" height="12" rx="2" class="level-1" data-date="2026-05-02"/>
-<rect x="419" y="25" width="12" height="12" rx="2" class="level-1" data-date="2026-05-03"/>
-<rect x="499" y="41" width="12" height="12" rx="2" class="level-1" data-date="2026-06-08"/>
-<rect x="787" y="41" width="12" height="12" rx="2" class="level-3" data-date="2026-10-12"/>
-<rect x="787" y="57" width="12" height="12" rx="2" class="level-3" data-date="2026-10-13"/>
-<rect x="787" y="89" width="12" height="12" rx="2" class="level-2" data-date="2026-10-15"/>
-<rect x="787" y="105" width="12" height="12" rx="2" class="level-2" data-date="2026-10-16"/>
-<rect x="787" y="121" width="12" height="12" rx="2" class="level-1" data-date="2026-10-17"/>
-<rect x="803" y="25" width="12" height="12" rx="2" class="level-1" data-date="2026-10-18"/>
-<rect x="803" y="41" width="12" height="12" rx="2" class="level-2" data-date="2026-10-19"/>
-<rect x="803" y="105" width="12" height="12" rx="2" class="level-1" data-date="2026-10-23"/>
-<rect x="803" y="121" width="12" height="12" rx="2" class="level-1" data-date="2026-10-24"/>
-<rect x="867" y="25" width="12" height="12" rx="2" class="level-2" data-date="2026-11-15"/>
-<rect x="867" y="73" width="12" height="12" rx="2" class="level-2" data-date="2026-11-18"/>
-<rect x="867" y="89" width="12" height="12" rx="2" class="level-4" data-date="2026-11-19"/>
-<rect x="867" y="105" width="12" height="12" rx="2" class="level-4" data-date="2026-11-20"/>
-<rect x="867" y="121" width="12" height="12" rx="2" class="level-1" data-date="2026-11-21"/>
-<rect x="883" y="25" width="12" height="12" rx="2" class="level-3" data-date="2026-11-22"/>
-<rect x="883" y="41" width="12" height="12" rx="2" class="level-3" data-date="2026-11-23"/>
-<rect x="883" y="57" width="12" height="12" rx="2" class="level-1" data-date="2026-11-24"/>
-<rect x="883" y="73" width="12" height="12" rx="2" class="level-1" data-date="2026-11-25"/>
-<rect x="883" y="89" width="12" height="12" rx="2" class="level-2" data-date="2026-11-26"/>
-<rect x="883" y="105" width="12" height="12" rx="2" class="level-2" data-date="2026-11-27"/>
-<rect x="883" y="121" width="12" height="12" rx="2" class="level-1" data-date="2026-11-28"/>
-<rect x="899" y="25" width="12" height="12" rx="2" class="level-1" data-date="2026-11-29"/>
-<rect x="899" y="89" width="12" height="12" rx="2" class="level-1" data-date="2026-12-03"/>
-<rect x="899" y="105" width="12" height="12" rx="2" class="level-1" data-date="2026-12-04"/>
+<rect x="83" y="25" width="12" height="12" rx="2" class="level-1" data-date="2025-12-14"/>
+<rect x="83" y="41" width="12" height="12" rx="2" class="level-1" data-date="2025-12-15"/>
+<rect x="83" y="121" width="12" height="12" rx="2" class="level-2" data-date="2025-12-20"/>
+<rect x="99" y="25" width="12" height="12" rx="2" class="level-2" data-date="2025-12-21"/>
+<rect x="99" y="105" width="12" height="12" rx="2" class="level-1" data-date="2025-12-26"/>
+<rect x="115" y="25" width="12" height="12" rx="2" class="level-1" data-date="2025-12-28"/>
+<rect x="115" y="89" width="12" height="12" rx="2" class="level-1" data-date="2026-01-01"/>
+<rect x="131" y="105" width="12" height="12" rx="2" class="level-2" data-date="2026-01-09"/>
+<rect x="179" y="121" width="12" height="12" rx="2" class="level-1" data-date="2026-01-31"/>
+<rect x="227" y="41" width="12" height="12" rx="2" class="level-1" data-date="2026-02-16"/>
+<rect x="243" y="89" width="12" height="12" rx="2" class="level-1" data-date="2026-02-26"/>
+<rect x="259" y="41" width="12" height="12" rx="2" class="level-1" data-date="2026-03-02"/>
+<rect x="275" y="25" width="12" height="12" rx="2" class="level-1" data-date="2026-03-08"/>
+<rect x="275" y="89" width="12" height="12" rx="2" class="level-2" data-date="2026-03-12"/>
+<rect x="275" y="105" width="12" height="12" rx="2" class="level-4" data-date="2026-03-13"/>
+<rect x="275" y="121" width="12" height="12" rx="2" class="level-4" data-date="2026-03-14"/>
+<rect x="291" y="25" width="12" height="12" rx="2" class="level-2" data-date="2026-03-15"/>
+<rect x="307" y="25" width="12" height="12" rx="2" class="level-1" data-date="2026-03-22"/>
+<rect x="323" y="25" width="12" height="12" rx="2" class="level-1" data-date="2026-03-29"/>
+<rect x="339" y="89" width="12" height="12" rx="2" class="level-2" data-date="2026-04-09"/>
+<rect x="339" y="105" width="12" height="12" rx="2" class="level-3" data-date="2026-04-10"/>
+<rect x="339" y="121" width="12" height="12" rx="2" class="level-3" data-date="2026-04-11"/>
+<rect x="355" y="25" width="12" height="12" rx="2" class="level-2" data-date="2026-04-12"/>
+<rect x="355" y="41" width="12" height="12" rx="2" class="level-4" data-date="2026-04-13"/>
+<rect x="355" y="57" width="12" height="12" rx="2" class="level-2" data-date="2026-04-14"/>
+<rect x="355" y="73" width="12" height="12" rx="2" class="level-1" data-date="2026-04-15"/>
+<rect x="355" y="89" width="12" height="12" rx="2" class="level-4" data-date="2026-04-16"/>
+<rect x="355" y="105" width="12" height="12" rx="2" class="level-2" data-date="2026-04-17"/>
+<rect x="355" y="121" width="12" height="12" rx="2" class="level-3" data-date="2026-04-18"/>
+<rect x="371" y="25" width="12" height="12" rx="2" class="level-3" data-date="2026-04-19"/>
+<rect x="371" y="73" width="12" height="12" rx="2" class="level-3" data-date="2026-04-22"/>
+<rect x="371" y="89" width="12" height="12" rx="2" class="level-2" data-date="2026-04-23"/>
+<rect x="371" y="105" width="12" height="12" rx="2" class="level-1" data-date="2026-04-24"/>
+<rect x="371" y="121" width="12" height="12" rx="2" class="level-3" data-date="2026-04-25"/>
+<rect x="387" y="73" width="12" height="12" rx="2" class="level-1" data-date="2026-04-29"/>
+<rect x="387" y="121" width="12" height="12" rx="2" class="level-1" data-date="2026-05-02"/>
+<rect x="403" y="25" width="12" height="12" rx="2" class="level-1" data-date="2026-05-03"/>
+<rect x="483" y="41" width="12" height="12" rx="2" class="level-1" data-date="2026-06-08"/>
+<rect x="771" y="41" width="12" height="12" rx="2" class="level-3" data-date="2026-10-12"/>
+<rect x="771" y="57" width="12" height="12" rx="2" class="level-3" data-date="2026-10-13"/>
+<rect x="771" y="89" width="12" height="12" rx="2" class="level-2" data-date="2026-10-15"/>
+<rect x="771" y="105" width="12" height="12" rx="2" class="level-2" data-date="2026-10-16"/>
+<rect x="771" y="121" width="12" height="12" rx="2" class="level-1" data-date="2026-10-17"/>
+<rect x="787" y="25" width="12" height="12" rx="2" class="level-1" data-date="2026-10-18"/>
+<rect x="787" y="41" width="12" height="12" rx="2" class="level-2" data-date="2026-10-19"/>
+<rect x="787" y="105" width="12" height="12" rx="2" class="level-1" data-date="2026-10-23"/>
+<rect x="787" y="121" width="12" height="12" rx="2" class="level-1" data-date="2026-10-24"/>
+<rect x="851" y="25" width="12" height="12" rx="2" class="level-2" data-date="2026-11-15"/>
+<rect x="851" y="73" width="12" height="12" rx="2" class="level-2" data-date="2026-11-18"/>
+<rect x="851" y="89" width="12" height="12" rx="2" class="level-4" data-date="2026-11-19"/>
+<rect x="851" y="105" width="12" height="12" rx="2" class="level-4" data-date="2026-11-20"/>
+<rect x="851" y="121" width="12" height="12" rx="2" class="level-1" data-date="2026-11-21"/>
+<rect x="867" y="25" width="12" height="12" rx="2" class="level-3" data-date="2026-11-22"/>
+<rect x="867" y="41" width="12" height="12" rx="2" class="level-3" data-date="2026-11-23"/>
+<rect x="867" y="57" width="12" height="12" rx="2" class="level-1" data-date="2026-11-24"/>
+<rect x="867" y="73" width="12" height="12" rx="2" class="level-1" data-date="2026-11-25"/>
+<rect x="867" y="89" width="12" height="12" rx="2" class="level-2" data-date="2026-11-26"/>
+<rect x="867" y="105" width="12" height="12" rx="2" class="level-2" data-date="2026-11-27"/>
+<rect x="867" y="121" width="12" height="12" rx="2" class="level-1" data-date="2026-11-28"/>
+<rect x="883" y="25" width="12" height="12" rx="2" class="level-1" data-date="2026-11-29"/>
+<rect x="883" y="89" width="12" height="12" rx="2" class="level-1" data-date="2026-12-03"/>
+<rect x="883" y="105" width="12" height="12" rx="2" class="level-1" data-date="2026-12-04"/>
 <g transform="translate(32 86)" color="var(--mammoth)"><path d="M-16-3q-3 3-3 7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
     <path d="M-12 1h5l-1 9h-4Zm13-1h5l1 10H3Z" class="fur"/>
     <path d="M-17 1v-5c1-5 4-9 10-11 5-2 10-2 14 2 3 1 5 4 5 8v6l-4 3-1 6H2L1 4l-3 1-1-2-3 2-1-2-4 1-1 6h-4l1-7Z" fill="currentColor"/>
@@ -448,315 +448,315 @@ text{font-family:Consolas,monospace;font-size:10px;fill:var(--ink)}
 </g>
 <g class="animated">
 <g data-flight-date="2025-12-14" opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.037671;0.09589;1" dur="14.600000000000001s" repeatCount="indefinite"/>
-    <animateMotion path="M51 85 Q78 22 105 31" keyPoints="0;0;1;1" keyTimes="0;0.037671;0.09589;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
+    <animateMotion path="M51 85 Q70 22 89 31" keyPoints="0;0;1;1" keyTimes="0;0.037671;0.09589;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
     <g><rect x="-4" y="-4" width="8" height="8" rx="2" class="level-1" /><animateTransform attributeName="transform" type="rotate" values="0;0;180;180" keyTimes="0;0.037671;0.09589;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
   </g>
-  <g data-land-date="2025-12-14"><rect x="99" y="25" width="12" height="12" rx="2" class="level-1" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.09589;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
+  <g data-land-date="2025-12-14"><rect x="83" y="25" width="12" height="12" rx="2" class="level-1" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.09589;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
 <g data-flight-date="2025-12-15" opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.0489;0.107119;1" dur="14.600000000000001s" repeatCount="indefinite"/>
-    <animateMotion path="M51 85 Q78 -2 105 47" keyPoints="0;0;1;1" keyTimes="0;0.0489;0.107119;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
+    <animateMotion path="M51 85 Q70 -2 89 47" keyPoints="0;0;1;1" keyTimes="0;0.0489;0.107119;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
     <g><rect x="-4" y="-4" width="8" height="8" rx="2" class="level-1" /><animateTransform attributeName="transform" type="rotate" values="0;0;180;180" keyTimes="0;0.0489;0.107119;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
   </g>
-  <g data-land-date="2025-12-15"><rect x="99" y="41" width="12" height="12" rx="2" class="level-1" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.107119;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
+  <g data-land-date="2025-12-15"><rect x="83" y="41" width="12" height="12" rx="2" class="level-1" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.107119;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
 <g data-flight-date="2025-12-20" opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.060128;0.118347;1" dur="14.600000000000001s" repeatCount="indefinite"/>
-    <animateMotion path="M51 85 Q78 22 105 127" keyPoints="0;0;1;1" keyTimes="0;0.060128;0.118347;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
+    <animateMotion path="M51 85 Q70 22 89 127" keyPoints="0;0;1;1" keyTimes="0;0.060128;0.118347;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
     <g><rect x="-4" y="-4" width="8" height="8" rx="2" class="level-2" /><animateTransform attributeName="transform" type="rotate" values="0;0;180;180" keyTimes="0;0.060128;0.118347;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
   </g>
-  <g data-land-date="2025-12-20"><rect x="99" y="121" width="12" height="12" rx="2" class="level-2" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.118347;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
+  <g data-land-date="2025-12-20"><rect x="83" y="121" width="12" height="12" rx="2" class="level-2" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.118347;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
 <g data-flight-date="2025-12-21" opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.071356;0.129576;1" dur="14.600000000000001s" repeatCount="indefinite"/>
-    <animateMotion path="M51 85 Q86 22 121 31" keyPoints="0;0;1;1" keyTimes="0;0.071356;0.129576;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
+    <animateMotion path="M51 85 Q78 22 105 31" keyPoints="0;0;1;1" keyTimes="0;0.071356;0.129576;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
     <g><rect x="-4" y="-4" width="8" height="8" rx="2" class="level-2" /><animateTransform attributeName="transform" type="rotate" values="0;0;180;180" keyTimes="0;0.071356;0.129576;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
   </g>
-  <g data-land-date="2025-12-21"><rect x="115" y="25" width="12" height="12" rx="2" class="level-2" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.129576;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
+  <g data-land-date="2025-12-21"><rect x="99" y="25" width="12" height="12" rx="2" class="level-2" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.129576;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
 <g data-flight-date="2025-12-26" opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.082585;0.140804;1" dur="14.600000000000001s" repeatCount="indefinite"/>
-    <animateMotion path="M51 85 Q86 14 121 111" keyPoints="0;0;1;1" keyTimes="0;0.082585;0.140804;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
+    <animateMotion path="M51 85 Q78 14 105 111" keyPoints="0;0;1;1" keyTimes="0;0.082585;0.140804;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
     <g><rect x="-4" y="-4" width="8" height="8" rx="2" class="level-1" /><animateTransform attributeName="transform" type="rotate" values="0;0;180;180" keyTimes="0;0.082585;0.140804;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
   </g>
-  <g data-land-date="2025-12-26"><rect x="115" y="105" width="12" height="12" rx="2" class="level-1" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.140804;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
+  <g data-land-date="2025-12-26"><rect x="99" y="105" width="12" height="12" rx="2" class="level-1" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.140804;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
 <g data-flight-date="2025-12-28" opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.093813;0.152032;1" dur="14.600000000000001s" repeatCount="indefinite"/>
-    <animateMotion path="M51 85 Q94 22 137 31" keyPoints="0;0;1;1" keyTimes="0;0.093813;0.152032;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
+    <animateMotion path="M51 85 Q86 22 121 31" keyPoints="0;0;1;1" keyTimes="0;0.093813;0.152032;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
     <g><rect x="-4" y="-4" width="8" height="8" rx="2" class="level-1" /><animateTransform attributeName="transform" type="rotate" values="0;0;180;180" keyTimes="0;0.093813;0.152032;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
   </g>
-  <g data-land-date="2025-12-28"><rect x="131" y="25" width="12" height="12" rx="2" class="level-1" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.152032;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
+  <g data-land-date="2025-12-28"><rect x="115" y="25" width="12" height="12" rx="2" class="level-1" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.152032;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
 <g data-flight-date="2026-01-01" opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.105042;0.163261;1" dur="14.600000000000001s" repeatCount="indefinite"/>
-    <animateMotion path="M51 85 Q94 6 137 95" keyPoints="0;0;1;1" keyTimes="0;0.105042;0.163261;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
+    <animateMotion path="M51 85 Q86 6 121 95" keyPoints="0;0;1;1" keyTimes="0;0.105042;0.163261;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
     <g><rect x="-4" y="-4" width="8" height="8" rx="2" class="level-1" /><animateTransform attributeName="transform" type="rotate" values="0;0;180;180" keyTimes="0;0.105042;0.163261;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
   </g>
-  <g data-land-date="2026-01-01"><rect x="131" y="89" width="12" height="12" rx="2" class="level-1" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.163261;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
+  <g data-land-date="2026-01-01"><rect x="115" y="89" width="12" height="12" rx="2" class="level-1" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.163261;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
 <g data-flight-date="2026-01-09" opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.11627;0.174489;1" dur="14.600000000000001s" repeatCount="indefinite"/>
-    <animateMotion path="M51 85 Q102 14 153 111" keyPoints="0;0;1;1" keyTimes="0;0.11627;0.174489;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
+    <animateMotion path="M51 85 Q94 14 137 111" keyPoints="0;0;1;1" keyTimes="0;0.11627;0.174489;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
     <g><rect x="-4" y="-4" width="8" height="8" rx="2" class="level-2" /><animateTransform attributeName="transform" type="rotate" values="0;0;180;180" keyTimes="0;0.11627;0.174489;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
   </g>
-  <g data-land-date="2026-01-09"><rect x="147" y="105" width="12" height="12" rx="2" class="level-2" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.174489;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
+  <g data-land-date="2026-01-09"><rect x="131" y="105" width="12" height="12" rx="2" class="level-2" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.174489;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
 <g data-flight-date="2026-01-31" opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.127498;0.185717;1" dur="14.600000000000001s" repeatCount="indefinite"/>
-    <animateMotion path="M51 85 Q126 22 201 127" keyPoints="0;0;1;1" keyTimes="0;0.127498;0.185717;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
+    <animateMotion path="M51 85 Q118 22 185 127" keyPoints="0;0;1;1" keyTimes="0;0.127498;0.185717;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
     <g><rect x="-4" y="-4" width="8" height="8" rx="2" class="level-1" /><animateTransform attributeName="transform" type="rotate" values="0;0;180;180" keyTimes="0;0.127498;0.185717;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
   </g>
-  <g data-land-date="2026-01-31"><rect x="195" y="121" width="12" height="12" rx="2" class="level-1" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.185717;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
+  <g data-land-date="2026-01-31"><rect x="179" y="121" width="12" height="12" rx="2" class="level-1" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.185717;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
 <g data-flight-date="2026-02-16" opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.138727;0.196946;1" dur="14.600000000000001s" repeatCount="indefinite"/>
-    <animateMotion path="M51 85 Q150 -2 249 47" keyPoints="0;0;1;1" keyTimes="0;0.138727;0.196946;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
+    <animateMotion path="M51 85 Q142 -2 233 47" keyPoints="0;0;1;1" keyTimes="0;0.138727;0.196946;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
     <g><rect x="-4" y="-4" width="8" height="8" rx="2" class="level-1" /><animateTransform attributeName="transform" type="rotate" values="0;0;180;180" keyTimes="0;0.138727;0.196946;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
   </g>
-  <g data-land-date="2026-02-16"><rect x="243" y="41" width="12" height="12" rx="2" class="level-1" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.196946;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
+  <g data-land-date="2026-02-16"><rect x="227" y="41" width="12" height="12" rx="2" class="level-1" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.196946;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
 <g data-flight-date="2026-02-26" opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.149955;0.208174;1" dur="14.600000000000001s" repeatCount="indefinite"/>
-    <animateMotion path="M51 85 Q158 6 265 95" keyPoints="0;0;1;1" keyTimes="0;0.149955;0.208174;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
+    <animateMotion path="M51 85 Q150 6 249 95" keyPoints="0;0;1;1" keyTimes="0;0.149955;0.208174;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
     <g><rect x="-4" y="-4" width="8" height="8" rx="2" class="level-1" /><animateTransform attributeName="transform" type="rotate" values="0;0;180;180" keyTimes="0;0.149955;0.208174;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
   </g>
-  <g data-land-date="2026-02-26"><rect x="259" y="89" width="12" height="12" rx="2" class="level-1" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.208174;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
+  <g data-land-date="2026-02-26"><rect x="243" y="89" width="12" height="12" rx="2" class="level-1" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.208174;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
 <g data-flight-date="2026-03-02" opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.161183;0.219403;1" dur="14.600000000000001s" repeatCount="indefinite"/>
-    <animateMotion path="M51 85 Q166 -2 281 47" keyPoints="0;0;1;1" keyTimes="0;0.161183;0.219403;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
+    <animateMotion path="M51 85 Q158 -2 265 47" keyPoints="0;0;1;1" keyTimes="0;0.161183;0.219403;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
     <g><rect x="-4" y="-4" width="8" height="8" rx="2" class="level-1" /><animateTransform attributeName="transform" type="rotate" values="0;0;180;180" keyTimes="0;0.161183;0.219403;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
   </g>
-  <g data-land-date="2026-03-02"><rect x="275" y="41" width="12" height="12" rx="2" class="level-1" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.219403;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
+  <g data-land-date="2026-03-02"><rect x="259" y="41" width="12" height="12" rx="2" class="level-1" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.219403;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
 <g data-flight-date="2026-03-08" opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.172412;0.230631;1" dur="14.600000000000001s" repeatCount="indefinite"/>
-    <animateMotion path="M51 85 Q174 22 297 31" keyPoints="0;0;1;1" keyTimes="0;0.172412;0.230631;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
+    <animateMotion path="M51 85 Q166 22 281 31" keyPoints="0;0;1;1" keyTimes="0;0.172412;0.230631;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
     <g><rect x="-4" y="-4" width="8" height="8" rx="2" class="level-1" /><animateTransform attributeName="transform" type="rotate" values="0;0;180;180" keyTimes="0;0.172412;0.230631;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
   </g>
-  <g data-land-date="2026-03-08"><rect x="291" y="25" width="12" height="12" rx="2" class="level-1" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.230631;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
+  <g data-land-date="2026-03-08"><rect x="275" y="25" width="12" height="12" rx="2" class="level-1" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.230631;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
 <g data-flight-date="2026-03-12" opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.18364;0.241859;1" dur="14.600000000000001s" repeatCount="indefinite"/>
-    <animateMotion path="M51 85 Q174 6 297 95" keyPoints="0;0;1;1" keyTimes="0;0.18364;0.241859;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
+    <animateMotion path="M51 85 Q166 6 281 95" keyPoints="0;0;1;1" keyTimes="0;0.18364;0.241859;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
     <g><rect x="-4" y="-4" width="8" height="8" rx="2" class="level-2" /><animateTransform attributeName="transform" type="rotate" values="0;0;180;180" keyTimes="0;0.18364;0.241859;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
   </g>
-  <g data-land-date="2026-03-12"><rect x="291" y="89" width="12" height="12" rx="2" class="level-2" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.241859;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
+  <g data-land-date="2026-03-12"><rect x="275" y="89" width="12" height="12" rx="2" class="level-2" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.241859;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
 <g data-flight-date="2026-03-13" opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.194869;0.253088;1" dur="14.600000000000001s" repeatCount="indefinite"/>
-    <animateMotion path="M51 85 Q174 14 297 111" keyPoints="0;0;1;1" keyTimes="0;0.194869;0.253088;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
+    <animateMotion path="M51 85 Q166 14 281 111" keyPoints="0;0;1;1" keyTimes="0;0.194869;0.253088;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
     <g><rect x="-4" y="-4" width="8" height="8" rx="2" class="level-4" /><animateTransform attributeName="transform" type="rotate" values="0;0;180;180" keyTimes="0;0.194869;0.253088;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
   </g>
-  <g data-land-date="2026-03-13"><rect x="291" y="105" width="12" height="12" rx="2" class="level-4" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.253088;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
+  <g data-land-date="2026-03-13"><rect x="275" y="105" width="12" height="12" rx="2" class="level-4" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.253088;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
 <g data-flight-date="2026-03-14" opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.206097;0.264316;1" dur="14.600000000000001s" repeatCount="indefinite"/>
-    <animateMotion path="M51 85 Q174 22 297 127" keyPoints="0;0;1;1" keyTimes="0;0.206097;0.264316;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
+    <animateMotion path="M51 85 Q166 22 281 127" keyPoints="0;0;1;1" keyTimes="0;0.206097;0.264316;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
     <g><rect x="-4" y="-4" width="8" height="8" rx="2" class="level-4" /><animateTransform attributeName="transform" type="rotate" values="0;0;180;180" keyTimes="0;0.206097;0.264316;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
   </g>
-  <g data-land-date="2026-03-14"><rect x="291" y="121" width="12" height="12" rx="2" class="level-4" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.264316;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
+  <g data-land-date="2026-03-14"><rect x="275" y="121" width="12" height="12" rx="2" class="level-4" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.264316;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
 <g data-flight-date="2026-03-15" opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.217325;0.275545;1" dur="14.600000000000001s" repeatCount="indefinite"/>
-    <animateMotion path="M51 85 Q182 22 313 31" keyPoints="0;0;1;1" keyTimes="0;0.217325;0.275545;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
+    <animateMotion path="M51 85 Q174 22 297 31" keyPoints="0;0;1;1" keyTimes="0;0.217325;0.275545;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
     <g><rect x="-4" y="-4" width="8" height="8" rx="2" class="level-2" /><animateTransform attributeName="transform" type="rotate" values="0;0;180;180" keyTimes="0;0.217325;0.275545;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
   </g>
-  <g data-land-date="2026-03-15"><rect x="307" y="25" width="12" height="12" rx="2" class="level-2" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.275545;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
+  <g data-land-date="2026-03-15"><rect x="291" y="25" width="12" height="12" rx="2" class="level-2" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.275545;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
 <g data-flight-date="2026-03-22" opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.228554;0.286773;1" dur="14.600000000000001s" repeatCount="indefinite"/>
-    <animateMotion path="M51 85 Q190 22 329 31" keyPoints="0;0;1;1" keyTimes="0;0.228554;0.286773;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
+    <animateMotion path="M51 85 Q182 22 313 31" keyPoints="0;0;1;1" keyTimes="0;0.228554;0.286773;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
     <g><rect x="-4" y="-4" width="8" height="8" rx="2" class="level-1" /><animateTransform attributeName="transform" type="rotate" values="0;0;180;180" keyTimes="0;0.228554;0.286773;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
   </g>
-  <g data-land-date="2026-03-22"><rect x="323" y="25" width="12" height="12" rx="2" class="level-1" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.286773;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
+  <g data-land-date="2026-03-22"><rect x="307" y="25" width="12" height="12" rx="2" class="level-1" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.286773;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
 <g data-flight-date="2026-03-29" opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.239782;0.298001;1" dur="14.600000000000001s" repeatCount="indefinite"/>
-    <animateMotion path="M51 85 Q198 22 345 31" keyPoints="0;0;1;1" keyTimes="0;0.239782;0.298001;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
+    <animateMotion path="M51 85 Q190 22 329 31" keyPoints="0;0;1;1" keyTimes="0;0.239782;0.298001;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
     <g><rect x="-4" y="-4" width="8" height="8" rx="2" class="level-1" /><animateTransform attributeName="transform" type="rotate" values="0;0;180;180" keyTimes="0;0.239782;0.298001;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
   </g>
-  <g data-land-date="2026-03-29"><rect x="339" y="25" width="12" height="12" rx="2" class="level-1" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.298001;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
+  <g data-land-date="2026-03-29"><rect x="323" y="25" width="12" height="12" rx="2" class="level-1" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.298001;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
 <g data-flight-date="2026-04-09" opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.251011;0.30923;1" dur="14.600000000000001s" repeatCount="indefinite"/>
-    <animateMotion path="M51 85 Q206 6 361 95" keyPoints="0;0;1;1" keyTimes="0;0.251011;0.30923;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
+    <animateMotion path="M51 85 Q198 6 345 95" keyPoints="0;0;1;1" keyTimes="0;0.251011;0.30923;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
     <g><rect x="-4" y="-4" width="8" height="8" rx="2" class="level-2" /><animateTransform attributeName="transform" type="rotate" values="0;0;180;180" keyTimes="0;0.251011;0.30923;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
   </g>
-  <g data-land-date="2026-04-09"><rect x="355" y="89" width="12" height="12" rx="2" class="level-2" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.30923;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
+  <g data-land-date="2026-04-09"><rect x="339" y="89" width="12" height="12" rx="2" class="level-2" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.30923;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
 <g data-flight-date="2026-04-10" opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.262239;0.320458;1" dur="14.600000000000001s" repeatCount="indefinite"/>
-    <animateMotion path="M51 85 Q206 14 361 111" keyPoints="0;0;1;1" keyTimes="0;0.262239;0.320458;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
+    <animateMotion path="M51 85 Q198 14 345 111" keyPoints="0;0;1;1" keyTimes="0;0.262239;0.320458;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
     <g><rect x="-4" y="-4" width="8" height="8" rx="2" class="level-3" /><animateTransform attributeName="transform" type="rotate" values="0;0;180;180" keyTimes="0;0.262239;0.320458;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
   </g>
-  <g data-land-date="2026-04-10"><rect x="355" y="105" width="12" height="12" rx="2" class="level-3" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.320458;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
+  <g data-land-date="2026-04-10"><rect x="339" y="105" width="12" height="12" rx="2" class="level-3" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.320458;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
 <g data-flight-date="2026-04-11" opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.273467;0.331687;1" dur="14.600000000000001s" repeatCount="indefinite"/>
-    <animateMotion path="M51 85 Q206 22 361 127" keyPoints="0;0;1;1" keyTimes="0;0.273467;0.331687;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
+    <animateMotion path="M51 85 Q198 22 345 127" keyPoints="0;0;1;1" keyTimes="0;0.273467;0.331687;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
     <g><rect x="-4" y="-4" width="8" height="8" rx="2" class="level-3" /><animateTransform attributeName="transform" type="rotate" values="0;0;180;180" keyTimes="0;0.273467;0.331687;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
   </g>
-  <g data-land-date="2026-04-11"><rect x="355" y="121" width="12" height="12" rx="2" class="level-3" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.331687;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
+  <g data-land-date="2026-04-11"><rect x="339" y="121" width="12" height="12" rx="2" class="level-3" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.331687;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
 <g data-flight-date="2026-04-12" opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.284696;0.342915;1" dur="14.600000000000001s" repeatCount="indefinite"/>
-    <animateMotion path="M51 85 Q214 22 377 31" keyPoints="0;0;1;1" keyTimes="0;0.284696;0.342915;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
+    <animateMotion path="M51 85 Q206 22 361 31" keyPoints="0;0;1;1" keyTimes="0;0.284696;0.342915;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
     <g><rect x="-4" y="-4" width="8" height="8" rx="2" class="level-2" /><animateTransform attributeName="transform" type="rotate" values="0;0;180;180" keyTimes="0;0.284696;0.342915;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
   </g>
-  <g data-land-date="2026-04-12"><rect x="371" y="25" width="12" height="12" rx="2" class="level-2" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.342915;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
+  <g data-land-date="2026-04-12"><rect x="355" y="25" width="12" height="12" rx="2" class="level-2" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.342915;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
 <g data-flight-date="2026-04-13" opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.295924;0.354143;1" dur="14.600000000000001s" repeatCount="indefinite"/>
-    <animateMotion path="M51 85 Q214 -2 377 47" keyPoints="0;0;1;1" keyTimes="0;0.295924;0.354143;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
+    <animateMotion path="M51 85 Q206 -2 361 47" keyPoints="0;0;1;1" keyTimes="0;0.295924;0.354143;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
     <g><rect x="-4" y="-4" width="8" height="8" rx="2" class="level-4" /><animateTransform attributeName="transform" type="rotate" values="0;0;180;180" keyTimes="0;0.295924;0.354143;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
   </g>
-  <g data-land-date="2026-04-13"><rect x="371" y="41" width="12" height="12" rx="2" class="level-4" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.354143;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
+  <g data-land-date="2026-04-13"><rect x="355" y="41" width="12" height="12" rx="2" class="level-4" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.354143;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
 <g data-flight-date="2026-04-14" opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.307152;0.365372;1" dur="14.600000000000001s" repeatCount="indefinite"/>
-    <animateMotion path="M51 85 Q214 -10 377 63" keyPoints="0;0;1;1" keyTimes="0;0.307152;0.365372;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
+    <animateMotion path="M51 85 Q206 -10 361 63" keyPoints="0;0;1;1" keyTimes="0;0.307152;0.365372;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
     <g><rect x="-4" y="-4" width="8" height="8" rx="2" class="level-2" /><animateTransform attributeName="transform" type="rotate" values="0;0;180;180" keyTimes="0;0.307152;0.365372;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
   </g>
-  <g data-land-date="2026-04-14"><rect x="371" y="57" width="12" height="12" rx="2" class="level-2" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.365372;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
+  <g data-land-date="2026-04-14"><rect x="355" y="57" width="12" height="12" rx="2" class="level-2" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.365372;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
 <g data-flight-date="2026-04-15" opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.318381;0.3766;1" dur="14.600000000000001s" repeatCount="indefinite"/>
-    <animateMotion path="M51 85 Q214 -2 377 79" keyPoints="0;0;1;1" keyTimes="0;0.318381;0.3766;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
+    <animateMotion path="M51 85 Q206 -2 361 79" keyPoints="0;0;1;1" keyTimes="0;0.318381;0.3766;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
     <g><rect x="-4" y="-4" width="8" height="8" rx="2" class="level-1" /><animateTransform attributeName="transform" type="rotate" values="0;0;180;180" keyTimes="0;0.318381;0.3766;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
   </g>
-  <g data-land-date="2026-04-15"><rect x="371" y="73" width="12" height="12" rx="2" class="level-1" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.3766;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
+  <g data-land-date="2026-04-15"><rect x="355" y="73" width="12" height="12" rx="2" class="level-1" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.3766;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
 <g data-flight-date="2026-04-16" opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.329609;0.387828;1" dur="14.600000000000001s" repeatCount="indefinite"/>
-    <animateMotion path="M51 85 Q214 6 377 95" keyPoints="0;0;1;1" keyTimes="0;0.329609;0.387828;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
+    <animateMotion path="M51 85 Q206 6 361 95" keyPoints="0;0;1;1" keyTimes="0;0.329609;0.387828;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
     <g><rect x="-4" y="-4" width="8" height="8" rx="2" class="level-4" /><animateTransform attributeName="transform" type="rotate" values="0;0;180;180" keyTimes="0;0.329609;0.387828;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
   </g>
-  <g data-land-date="2026-04-16"><rect x="371" y="89" width="12" height="12" rx="2" class="level-4" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.387828;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
+  <g data-land-date="2026-04-16"><rect x="355" y="89" width="12" height="12" rx="2" class="level-4" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.387828;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
 <g data-flight-date="2026-04-17" opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.340838;0.399057;1" dur="14.600000000000001s" repeatCount="indefinite"/>
-    <animateMotion path="M51 85 Q214 14 377 111" keyPoints="0;0;1;1" keyTimes="0;0.340838;0.399057;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
+    <animateMotion path="M51 85 Q206 14 361 111" keyPoints="0;0;1;1" keyTimes="0;0.340838;0.399057;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
     <g><rect x="-4" y="-4" width="8" height="8" rx="2" class="level-2" /><animateTransform attributeName="transform" type="rotate" values="0;0;180;180" keyTimes="0;0.340838;0.399057;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
   </g>
-  <g data-land-date="2026-04-17"><rect x="371" y="105" width="12" height="12" rx="2" class="level-2" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.399057;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
+  <g data-land-date="2026-04-17"><rect x="355" y="105" width="12" height="12" rx="2" class="level-2" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.399057;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
 <g data-flight-date="2026-04-18" opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.352066;0.410285;1" dur="14.600000000000001s" repeatCount="indefinite"/>
-    <animateMotion path="M51 85 Q214 22 377 127" keyPoints="0;0;1;1" keyTimes="0;0.352066;0.410285;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
+    <animateMotion path="M51 85 Q206 22 361 127" keyPoints="0;0;1;1" keyTimes="0;0.352066;0.410285;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
     <g><rect x="-4" y="-4" width="8" height="8" rx="2" class="level-3" /><animateTransform attributeName="transform" type="rotate" values="0;0;180;180" keyTimes="0;0.352066;0.410285;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
   </g>
-  <g data-land-date="2026-04-18"><rect x="371" y="121" width="12" height="12" rx="2" class="level-3" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.410285;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
+  <g data-land-date="2026-04-18"><rect x="355" y="121" width="12" height="12" rx="2" class="level-3" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.410285;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
 <g data-flight-date="2026-04-19" opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.363294;0.421514;1" dur="14.600000000000001s" repeatCount="indefinite"/>
-    <animateMotion path="M51 85 Q222 22 393 31" keyPoints="0;0;1;1" keyTimes="0;0.363294;0.421514;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
+    <animateMotion path="M51 85 Q214 22 377 31" keyPoints="0;0;1;1" keyTimes="0;0.363294;0.421514;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
     <g><rect x="-4" y="-4" width="8" height="8" rx="2" class="level-3" /><animateTransform attributeName="transform" type="rotate" values="0;0;180;180" keyTimes="0;0.363294;0.421514;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
   </g>
-  <g data-land-date="2026-04-19"><rect x="387" y="25" width="12" height="12" rx="2" class="level-3" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.421514;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
+  <g data-land-date="2026-04-19"><rect x="371" y="25" width="12" height="12" rx="2" class="level-3" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.421514;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
 <g data-flight-date="2026-04-22" opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.374523;0.432742;1" dur="14.600000000000001s" repeatCount="indefinite"/>
-    <animateMotion path="M51 85 Q222 -2 393 79" keyPoints="0;0;1;1" keyTimes="0;0.374523;0.432742;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
+    <animateMotion path="M51 85 Q214 -2 377 79" keyPoints="0;0;1;1" keyTimes="0;0.374523;0.432742;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
     <g><rect x="-4" y="-4" width="8" height="8" rx="2" class="level-3" /><animateTransform attributeName="transform" type="rotate" values="0;0;180;180" keyTimes="0;0.374523;0.432742;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
   </g>
-  <g data-land-date="2026-04-22"><rect x="387" y="73" width="12" height="12" rx="2" class="level-3" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.432742;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
+  <g data-land-date="2026-04-22"><rect x="371" y="73" width="12" height="12" rx="2" class="level-3" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.432742;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
 <g data-flight-date="2026-04-23" opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.385751;0.44397;1" dur="14.600000000000001s" repeatCount="indefinite"/>
-    <animateMotion path="M51 85 Q222 6 393 95" keyPoints="0;0;1;1" keyTimes="0;0.385751;0.44397;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
+    <animateMotion path="M51 85 Q214 6 377 95" keyPoints="0;0;1;1" keyTimes="0;0.385751;0.44397;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
     <g><rect x="-4" y="-4" width="8" height="8" rx="2" class="level-2" /><animateTransform attributeName="transform" type="rotate" values="0;0;180;180" keyTimes="0;0.385751;0.44397;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
   </g>
-  <g data-land-date="2026-04-23"><rect x="387" y="89" width="12" height="12" rx="2" class="level-2" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.44397;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
+  <g data-land-date="2026-04-23"><rect x="371" y="89" width="12" height="12" rx="2" class="level-2" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.44397;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
 <g data-flight-date="2026-04-24" opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.39698;0.455199;1" dur="14.600000000000001s" repeatCount="indefinite"/>
-    <animateMotion path="M51 85 Q222 14 393 111" keyPoints="0;0;1;1" keyTimes="0;0.39698;0.455199;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
+    <animateMotion path="M51 85 Q214 14 377 111" keyPoints="0;0;1;1" keyTimes="0;0.39698;0.455199;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
     <g><rect x="-4" y="-4" width="8" height="8" rx="2" class="level-1" /><animateTransform attributeName="transform" type="rotate" values="0;0;180;180" keyTimes="0;0.39698;0.455199;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
   </g>
-  <g data-land-date="2026-04-24"><rect x="387" y="105" width="12" height="12" rx="2" class="level-1" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.455199;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
+  <g data-land-date="2026-04-24"><rect x="371" y="105" width="12" height="12" rx="2" class="level-1" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.455199;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
 <g data-flight-date="2026-04-25" opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.408208;0.466427;1" dur="14.600000000000001s" repeatCount="indefinite"/>
-    <animateMotion path="M51 85 Q222 22 393 127" keyPoints="0;0;1;1" keyTimes="0;0.408208;0.466427;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
+    <animateMotion path="M51 85 Q214 22 377 127" keyPoints="0;0;1;1" keyTimes="0;0.408208;0.466427;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
     <g><rect x="-4" y="-4" width="8" height="8" rx="2" class="level-3" /><animateTransform attributeName="transform" type="rotate" values="0;0;180;180" keyTimes="0;0.408208;0.466427;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
   </g>
-  <g data-land-date="2026-04-25"><rect x="387" y="121" width="12" height="12" rx="2" class="level-3" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.466427;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
+  <g data-land-date="2026-04-25"><rect x="371" y="121" width="12" height="12" rx="2" class="level-3" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.466427;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
 <g data-flight-date="2026-04-29" opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.419436;0.477656;1" dur="14.600000000000001s" repeatCount="indefinite"/>
-    <animateMotion path="M51 85 Q230 -2 409 79" keyPoints="0;0;1;1" keyTimes="0;0.419436;0.477656;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
+    <animateMotion path="M51 85 Q222 -2 393 79" keyPoints="0;0;1;1" keyTimes="0;0.419436;0.477656;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
     <g><rect x="-4" y="-4" width="8" height="8" rx="2" class="level-1" /><animateTransform attributeName="transform" type="rotate" values="0;0;180;180" keyTimes="0;0.419436;0.477656;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
   </g>
-  <g data-land-date="2026-04-29"><rect x="403" y="73" width="12" height="12" rx="2" class="level-1" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.477656;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
+  <g data-land-date="2026-04-29"><rect x="387" y="73" width="12" height="12" rx="2" class="level-1" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.477656;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
 <g data-flight-date="2026-05-02" opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.430665;0.488884;1" dur="14.600000000000001s" repeatCount="indefinite"/>
-    <animateMotion path="M51 85 Q230 22 409 127" keyPoints="0;0;1;1" keyTimes="0;0.430665;0.488884;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
+    <animateMotion path="M51 85 Q222 22 393 127" keyPoints="0;0;1;1" keyTimes="0;0.430665;0.488884;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
     <g><rect x="-4" y="-4" width="8" height="8" rx="2" class="level-1" /><animateTransform attributeName="transform" type="rotate" values="0;0;180;180" keyTimes="0;0.430665;0.488884;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
   </g>
-  <g data-land-date="2026-05-02"><rect x="403" y="121" width="12" height="12" rx="2" class="level-1" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.488884;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
+  <g data-land-date="2026-05-02"><rect x="387" y="121" width="12" height="12" rx="2" class="level-1" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.488884;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
 <g data-flight-date="2026-05-03" opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.441893;0.500112;1" dur="14.600000000000001s" repeatCount="indefinite"/>
-    <animateMotion path="M51 85 Q238 22 425 31" keyPoints="0;0;1;1" keyTimes="0;0.441893;0.500112;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
+    <animateMotion path="M51 85 Q230 22 409 31" keyPoints="0;0;1;1" keyTimes="0;0.441893;0.500112;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
     <g><rect x="-4" y="-4" width="8" height="8" rx="2" class="level-1" /><animateTransform attributeName="transform" type="rotate" values="0;0;180;180" keyTimes="0;0.441893;0.500112;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
   </g>
-  <g data-land-date="2026-05-03"><rect x="419" y="25" width="12" height="12" rx="2" class="level-1" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.500112;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
+  <g data-land-date="2026-05-03"><rect x="403" y="25" width="12" height="12" rx="2" class="level-1" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.500112;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
 <g data-flight-date="2026-06-08" opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.453121;0.511341;1" dur="14.600000000000001s" repeatCount="indefinite"/>
-    <animateMotion path="M51 85 Q278 -2 505 47" keyPoints="0;0;1;1" keyTimes="0;0.453121;0.511341;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
+    <animateMotion path="M51 85 Q270 -2 489 47" keyPoints="0;0;1;1" keyTimes="0;0.453121;0.511341;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
     <g><rect x="-4" y="-4" width="8" height="8" rx="2" class="level-1" /><animateTransform attributeName="transform" type="rotate" values="0;0;180;180" keyTimes="0;0.453121;0.511341;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
   </g>
-  <g data-land-date="2026-06-08"><rect x="499" y="41" width="12" height="12" rx="2" class="level-1" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.511341;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
+  <g data-land-date="2026-06-08"><rect x="483" y="41" width="12" height="12" rx="2" class="level-1" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.511341;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
 <g data-flight-date="2026-10-12" opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.46435;0.522569;1" dur="14.600000000000001s" repeatCount="indefinite"/>
-    <animateMotion path="M51 85 Q422 -2 793 47" keyPoints="0;0;1;1" keyTimes="0;0.46435;0.522569;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
+    <animateMotion path="M51 85 Q414 -2 777 47" keyPoints="0;0;1;1" keyTimes="0;0.46435;0.522569;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
     <g><rect x="-4" y="-4" width="8" height="8" rx="2" class="level-3" /><animateTransform attributeName="transform" type="rotate" values="0;0;180;180" keyTimes="0;0.46435;0.522569;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
   </g>
-  <g data-land-date="2026-10-12"><rect x="787" y="41" width="12" height="12" rx="2" class="level-3" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.522569;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
+  <g data-land-date="2026-10-12"><rect x="771" y="41" width="12" height="12" rx="2" class="level-3" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.522569;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
 <g data-flight-date="2026-10-13" opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.475578;0.533797;1" dur="14.600000000000001s" repeatCount="indefinite"/>
-    <animateMotion path="M51 85 Q422 -10 793 63" keyPoints="0;0;1;1" keyTimes="0;0.475578;0.533797;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
+    <animateMotion path="M51 85 Q414 -10 777 63" keyPoints="0;0;1;1" keyTimes="0;0.475578;0.533797;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
     <g><rect x="-4" y="-4" width="8" height="8" rx="2" class="level-3" /><animateTransform attributeName="transform" type="rotate" values="0;0;180;180" keyTimes="0;0.475578;0.533797;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
   </g>
-  <g data-land-date="2026-10-13"><rect x="787" y="57" width="12" height="12" rx="2" class="level-3" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.533797;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
+  <g data-land-date="2026-10-13"><rect x="771" y="57" width="12" height="12" rx="2" class="level-3" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.533797;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
 <g data-flight-date="2026-10-15" opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.486807;0.545026;1" dur="14.600000000000001s" repeatCount="indefinite"/>
-    <animateMotion path="M51 85 Q422 6 793 95" keyPoints="0;0;1;1" keyTimes="0;0.486807;0.545026;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
+    <animateMotion path="M51 85 Q414 6 777 95" keyPoints="0;0;1;1" keyTimes="0;0.486807;0.545026;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
     <g><rect x="-4" y="-4" width="8" height="8" rx="2" class="level-2" /><animateTransform attributeName="transform" type="rotate" values="0;0;180;180" keyTimes="0;0.486807;0.545026;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
   </g>
-  <g data-land-date="2026-10-15"><rect x="787" y="89" width="12" height="12" rx="2" class="level-2" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.545026;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
+  <g data-land-date="2026-10-15"><rect x="771" y="89" width="12" height="12" rx="2" class="level-2" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.545026;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
 <g data-flight-date="2026-10-16" opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.498035;0.556254;1" dur="14.600000000000001s" repeatCount="indefinite"/>
-    <animateMotion path="M51 85 Q422 14 793 111" keyPoints="0;0;1;1" keyTimes="0;0.498035;0.556254;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
+    <animateMotion path="M51 85 Q414 14 777 111" keyPoints="0;0;1;1" keyTimes="0;0.498035;0.556254;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
     <g><rect x="-4" y="-4" width="8" height="8" rx="2" class="level-2" /><animateTransform attributeName="transform" type="rotate" values="0;0;180;180" keyTimes="0;0.498035;0.556254;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
   </g>
-  <g data-land-date="2026-10-16"><rect x="787" y="105" width="12" height="12" rx="2" class="level-2" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.556254;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
+  <g data-land-date="2026-10-16"><rect x="771" y="105" width="12" height="12" rx="2" class="level-2" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.556254;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
 <g data-flight-date="2026-10-17" opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.509263;0.567483;1" dur="14.600000000000001s" repeatCount="indefinite"/>
-    <animateMotion path="M51 85 Q422 22 793 127" keyPoints="0;0;1;1" keyTimes="0;0.509263;0.567483;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
+    <animateMotion path="M51 85 Q414 22 777 127" keyPoints="0;0;1;1" keyTimes="0;0.509263;0.567483;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
     <g><rect x="-4" y="-4" width="8" height="8" rx="2" class="level-1" /><animateTransform attributeName="transform" type="rotate" values="0;0;180;180" keyTimes="0;0.509263;0.567483;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
   </g>
-  <g data-land-date="2026-10-17"><rect x="787" y="121" width="12" height="12" rx="2" class="level-1" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.567483;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
+  <g data-land-date="2026-10-17"><rect x="771" y="121" width="12" height="12" rx="2" class="level-1" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.567483;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
 <g data-flight-date="2026-10-18" opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.520492;0.578711;1" dur="14.600000000000001s" repeatCount="indefinite"/>
-    <animateMotion path="M51 85 Q430 22 809 31" keyPoints="0;0;1;1" keyTimes="0;0.520492;0.578711;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
+    <animateMotion path="M51 85 Q422 22 793 31" keyPoints="0;0;1;1" keyTimes="0;0.520492;0.578711;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
     <g><rect x="-4" y="-4" width="8" height="8" rx="2" class="level-1" /><animateTransform attributeName="transform" type="rotate" values="0;0;180;180" keyTimes="0;0.520492;0.578711;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
   </g>
-  <g data-land-date="2026-10-18"><rect x="803" y="25" width="12" height="12" rx="2" class="level-1" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.578711;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
+  <g data-land-date="2026-10-18"><rect x="787" y="25" width="12" height="12" rx="2" class="level-1" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.578711;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
 <g data-flight-date="2026-10-19" opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.53172;0.589939;1" dur="14.600000000000001s" repeatCount="indefinite"/>
-    <animateMotion path="M51 85 Q430 -2 809 47" keyPoints="0;0;1;1" keyTimes="0;0.53172;0.589939;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
+    <animateMotion path="M51 85 Q422 -2 793 47" keyPoints="0;0;1;1" keyTimes="0;0.53172;0.589939;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
     <g><rect x="-4" y="-4" width="8" height="8" rx="2" class="level-2" /><animateTransform attributeName="transform" type="rotate" values="0;0;180;180" keyTimes="0;0.53172;0.589939;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
   </g>
-  <g data-land-date="2026-10-19"><rect x="803" y="41" width="12" height="12" rx="2" class="level-2" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.589939;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
+  <g data-land-date="2026-10-19"><rect x="787" y="41" width="12" height="12" rx="2" class="level-2" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.589939;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
 <g data-flight-date="2026-10-23" opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.542949;0.601168;1" dur="14.600000000000001s" repeatCount="indefinite"/>
-    <animateMotion path="M51 85 Q430 14 809 111" keyPoints="0;0;1;1" keyTimes="0;0.542949;0.601168;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
+    <animateMotion path="M51 85 Q422 14 793 111" keyPoints="0;0;1;1" keyTimes="0;0.542949;0.601168;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
     <g><rect x="-4" y="-4" width="8" height="8" rx="2" class="level-1" /><animateTransform attributeName="transform" type="rotate" values="0;0;180;180" keyTimes="0;0.542949;0.601168;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
   </g>
-  <g data-land-date="2026-10-23"><rect x="803" y="105" width="12" height="12" rx="2" class="level-1" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.601168;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
+  <g data-land-date="2026-10-23"><rect x="787" y="105" width="12" height="12" rx="2" class="level-1" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.601168;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
 <g data-flight-date="2026-10-24" opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.554177;0.612396;1" dur="14.600000000000001s" repeatCount="indefinite"/>
-    <animateMotion path="M51 85 Q430 22 809 127" keyPoints="0;0;1;1" keyTimes="0;0.554177;0.612396;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
+    <animateMotion path="M51 85 Q422 22 793 127" keyPoints="0;0;1;1" keyTimes="0;0.554177;0.612396;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
     <g><rect x="-4" y="-4" width="8" height="8" rx="2" class="level-1" /><animateTransform attributeName="transform" type="rotate" values="0;0;180;180" keyTimes="0;0.554177;0.612396;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
   </g>
-  <g data-land-date="2026-10-24"><rect x="803" y="121" width="12" height="12" rx="2" class="level-1" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.612396;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
+  <g data-land-date="2026-10-24"><rect x="787" y="121" width="12" height="12" rx="2" class="level-1" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.612396;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
 <g data-flight-date="2026-11-15" opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.565405;0.623625;1" dur="14.600000000000001s" repeatCount="indefinite"/>
-    <animateMotion path="M51 85 Q462 22 873 31" keyPoints="0;0;1;1" keyTimes="0;0.565405;0.623625;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
+    <animateMotion path="M51 85 Q454 22 857 31" keyPoints="0;0;1;1" keyTimes="0;0.565405;0.623625;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
     <g><rect x="-4" y="-4" width="8" height="8" rx="2" class="level-2" /><animateTransform attributeName="transform" type="rotate" values="0;0;180;180" keyTimes="0;0.565405;0.623625;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
   </g>
-  <g data-land-date="2026-11-15"><rect x="867" y="25" width="12" height="12" rx="2" class="level-2" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.623625;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
+  <g data-land-date="2026-11-15"><rect x="851" y="25" width="12" height="12" rx="2" class="level-2" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.623625;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
 <g data-flight-date="2026-11-18" opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.576634;0.634853;1" dur="14.600000000000001s" repeatCount="indefinite"/>
-    <animateMotion path="M51 85 Q462 -2 873 79" keyPoints="0;0;1;1" keyTimes="0;0.576634;0.634853;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
+    <animateMotion path="M51 85 Q454 -2 857 79" keyPoints="0;0;1;1" keyTimes="0;0.576634;0.634853;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
     <g><rect x="-4" y="-4" width="8" height="8" rx="2" class="level-2" /><animateTransform attributeName="transform" type="rotate" values="0;0;180;180" keyTimes="0;0.576634;0.634853;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
   </g>
-  <g data-land-date="2026-11-18"><rect x="867" y="73" width="12" height="12" rx="2" class="level-2" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.634853;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
+  <g data-land-date="2026-11-18"><rect x="851" y="73" width="12" height="12" rx="2" class="level-2" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.634853;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
 <g data-flight-date="2026-11-19" opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.587862;0.646081;1" dur="14.600000000000001s" repeatCount="indefinite"/>
-    <animateMotion path="M51 85 Q462 6 873 95" keyPoints="0;0;1;1" keyTimes="0;0.587862;0.646081;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
+    <animateMotion path="M51 85 Q454 6 857 95" keyPoints="0;0;1;1" keyTimes="0;0.587862;0.646081;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
     <g><rect x="-4" y="-4" width="8" height="8" rx="2" class="level-4" /><animateTransform attributeName="transform" type="rotate" values="0;0;180;180" keyTimes="0;0.587862;0.646081;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
   </g>
-  <g data-land-date="2026-11-19"><rect x="867" y="89" width="12" height="12" rx="2" class="level-4" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.646081;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
+  <g data-land-date="2026-11-19"><rect x="851" y="89" width="12" height="12" rx="2" class="level-4" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.646081;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
 <g data-flight-date="2026-11-20" opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.599091;0.65731;1" dur="14.600000000000001s" repeatCount="indefinite"/>
-    <animateMotion path="M51 85 Q462 14 873 111" keyPoints="0;0;1;1" keyTimes="0;0.599091;0.65731;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
+    <animateMotion path="M51 85 Q454 14 857 111" keyPoints="0;0;1;1" keyTimes="0;0.599091;0.65731;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
     <g><rect x="-4" y="-4" width="8" height="8" rx="2" class="level-4" /><animateTransform attributeName="transform" type="rotate" values="0;0;180;180" keyTimes="0;0.599091;0.65731;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
   </g>
-  <g data-land-date="2026-11-20"><rect x="867" y="105" width="12" height="12" rx="2" class="level-4" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.65731;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
+  <g data-land-date="2026-11-20"><rect x="851" y="105" width="12" height="12" rx="2" class="level-4" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.65731;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
 <g data-flight-date="2026-11-21" opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.610319;0.668538;1" dur="14.600000000000001s" repeatCount="indefinite"/>
-    <animateMotion path="M51 85 Q462 22 873 127" keyPoints="0;0;1;1" keyTimes="0;0.610319;0.668538;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
+    <animateMotion path="M51 85 Q454 22 857 127" keyPoints="0;0;1;1" keyTimes="0;0.610319;0.668538;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
     <g><rect x="-4" y="-4" width="8" height="8" rx="2" class="level-1" /><animateTransform attributeName="transform" type="rotate" values="0;0;180;180" keyTimes="0;0.610319;0.668538;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
   </g>
-  <g data-land-date="2026-11-21"><rect x="867" y="121" width="12" height="12" rx="2" class="level-1" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.668538;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
+  <g data-land-date="2026-11-21"><rect x="851" y="121" width="12" height="12" rx="2" class="level-1" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.668538;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
 <g data-flight-date="2026-11-22" opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.621547;0.679766;1" dur="14.600000000000001s" repeatCount="indefinite"/>
-    <animateMotion path="M51 85 Q470 22 889 31" keyPoints="0;0;1;1" keyTimes="0;0.621547;0.679766;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
+    <animateMotion path="M51 85 Q462 22 873 31" keyPoints="0;0;1;1" keyTimes="0;0.621547;0.679766;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
     <g><rect x="-4" y="-4" width="8" height="8" rx="2" class="level-3" /><animateTransform attributeName="transform" type="rotate" values="0;0;180;180" keyTimes="0;0.621547;0.679766;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
   </g>
-  <g data-land-date="2026-11-22"><rect x="883" y="25" width="12" height="12" rx="2" class="level-3" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.679766;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
+  <g data-land-date="2026-11-22"><rect x="867" y="25" width="12" height="12" rx="2" class="level-3" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.679766;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
 <g data-flight-date="2026-11-23" opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.632776;0.690995;1" dur="14.600000000000001s" repeatCount="indefinite"/>
-    <animateMotion path="M51 85 Q470 -2 889 47" keyPoints="0;0;1;1" keyTimes="0;0.632776;0.690995;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
+    <animateMotion path="M51 85 Q462 -2 873 47" keyPoints="0;0;1;1" keyTimes="0;0.632776;0.690995;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
     <g><rect x="-4" y="-4" width="8" height="8" rx="2" class="level-3" /><animateTransform attributeName="transform" type="rotate" values="0;0;180;180" keyTimes="0;0.632776;0.690995;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
   </g>
-  <g data-land-date="2026-11-23"><rect x="883" y="41" width="12" height="12" rx="2" class="level-3" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.690995;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
+  <g data-land-date="2026-11-23"><rect x="867" y="41" width="12" height="12" rx="2" class="level-3" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.690995;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
 <g data-flight-date="2026-11-24" opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.644004;0.702223;1" dur="14.600000000000001s" repeatCount="indefinite"/>
-    <animateMotion path="M51 85 Q470 -10 889 63" keyPoints="0;0;1;1" keyTimes="0;0.644004;0.702223;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
+    <animateMotion path="M51 85 Q462 -10 873 63" keyPoints="0;0;1;1" keyTimes="0;0.644004;0.702223;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
     <g><rect x="-4" y="-4" width="8" height="8" rx="2" class="level-1" /><animateTransform attributeName="transform" type="rotate" values="0;0;180;180" keyTimes="0;0.644004;0.702223;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
   </g>
-  <g data-land-date="2026-11-24"><rect x="883" y="57" width="12" height="12" rx="2" class="level-1" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.702223;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
+  <g data-land-date="2026-11-24"><rect x="867" y="57" width="12" height="12" rx="2" class="level-1" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.702223;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
 <g data-flight-date="2026-11-25" opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.655232;0.713452;1" dur="14.600000000000001s" repeatCount="indefinite"/>
-    <animateMotion path="M51 85 Q470 -2 889 79" keyPoints="0;0;1;1" keyTimes="0;0.655232;0.713452;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
+    <animateMotion path="M51 85 Q462 -2 873 79" keyPoints="0;0;1;1" keyTimes="0;0.655232;0.713452;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
     <g><rect x="-4" y="-4" width="8" height="8" rx="2" class="level-1" /><animateTransform attributeName="transform" type="rotate" values="0;0;180;180" keyTimes="0;0.655232;0.713452;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
   </g>
-  <g data-land-date="2026-11-25"><rect x="883" y="73" width="12" height="12" rx="2" class="level-1" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.713452;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
+  <g data-land-date="2026-11-25"><rect x="867" y="73" width="12" height="12" rx="2" class="level-1" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.713452;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
 <g data-flight-date="2026-11-26" opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.666461;0.72468;1" dur="14.600000000000001s" repeatCount="indefinite"/>
-    <animateMotion path="M51 85 Q470 6 889 95" keyPoints="0;0;1;1" keyTimes="0;0.666461;0.72468;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
+    <animateMotion path="M51 85 Q462 6 873 95" keyPoints="0;0;1;1" keyTimes="0;0.666461;0.72468;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
     <g><rect x="-4" y="-4" width="8" height="8" rx="2" class="level-2" /><animateTransform attributeName="transform" type="rotate" values="0;0;180;180" keyTimes="0;0.666461;0.72468;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
   </g>
-  <g data-land-date="2026-11-26"><rect x="883" y="89" width="12" height="12" rx="2" class="level-2" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.72468;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
+  <g data-land-date="2026-11-26"><rect x="867" y="89" width="12" height="12" rx="2" class="level-2" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.72468;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
 <g data-flight-date="2026-11-27" opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.677689;0.735908;1" dur="14.600000000000001s" repeatCount="indefinite"/>
-    <animateMotion path="M51 85 Q470 14 889 111" keyPoints="0;0;1;1" keyTimes="0;0.677689;0.735908;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
+    <animateMotion path="M51 85 Q462 14 873 111" keyPoints="0;0;1;1" keyTimes="0;0.677689;0.735908;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
     <g><rect x="-4" y="-4" width="8" height="8" rx="2" class="level-2" /><animateTransform attributeName="transform" type="rotate" values="0;0;180;180" keyTimes="0;0.677689;0.735908;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
   </g>
-  <g data-land-date="2026-11-27"><rect x="883" y="105" width="12" height="12" rx="2" class="level-2" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.735908;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
+  <g data-land-date="2026-11-27"><rect x="867" y="105" width="12" height="12" rx="2" class="level-2" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.735908;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
 <g data-flight-date="2026-11-28" opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.688918;0.747137;1" dur="14.600000000000001s" repeatCount="indefinite"/>
-    <animateMotion path="M51 85 Q470 22 889 127" keyPoints="0;0;1;1" keyTimes="0;0.688918;0.747137;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
+    <animateMotion path="M51 85 Q462 22 873 127" keyPoints="0;0;1;1" keyTimes="0;0.688918;0.747137;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
     <g><rect x="-4" y="-4" width="8" height="8" rx="2" class="level-1" /><animateTransform attributeName="transform" type="rotate" values="0;0;180;180" keyTimes="0;0.688918;0.747137;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
   </g>
-  <g data-land-date="2026-11-28"><rect x="883" y="121" width="12" height="12" rx="2" class="level-1" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.747137;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
+  <g data-land-date="2026-11-28"><rect x="867" y="121" width="12" height="12" rx="2" class="level-1" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.747137;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
 <g data-flight-date="2026-11-29" opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.700146;0.758365;1" dur="14.600000000000001s" repeatCount="indefinite"/>
-    <animateMotion path="M51 85 Q478 22 905 31" keyPoints="0;0;1;1" keyTimes="0;0.700146;0.758365;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
+    <animateMotion path="M51 85 Q470 22 889 31" keyPoints="0;0;1;1" keyTimes="0;0.700146;0.758365;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
     <g><rect x="-4" y="-4" width="8" height="8" rx="2" class="level-1" /><animateTransform attributeName="transform" type="rotate" values="0;0;180;180" keyTimes="0;0.700146;0.758365;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
   </g>
-  <g data-land-date="2026-11-29"><rect x="899" y="25" width="12" height="12" rx="2" class="level-1" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.758365;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
+  <g data-land-date="2026-11-29"><rect x="883" y="25" width="12" height="12" rx="2" class="level-1" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.758365;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
 <g data-flight-date="2026-12-03" opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.711374;0.769594;1" dur="14.600000000000001s" repeatCount="indefinite"/>
-    <animateMotion path="M51 85 Q478 6 905 95" keyPoints="0;0;1;1" keyTimes="0;0.711374;0.769594;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
+    <animateMotion path="M51 85 Q470 6 889 95" keyPoints="0;0;1;1" keyTimes="0;0.711374;0.769594;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
     <g><rect x="-4" y="-4" width="8" height="8" rx="2" class="level-1" /><animateTransform attributeName="transform" type="rotate" values="0;0;180;180" keyTimes="0;0.711374;0.769594;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
   </g>
-  <g data-land-date="2026-12-03"><rect x="899" y="89" width="12" height="12" rx="2" class="level-1" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.769594;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
+  <g data-land-date="2026-12-03"><rect x="883" y="89" width="12" height="12" rx="2" class="level-1" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.769594;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
 <g data-flight-date="2026-12-04" opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.722603;0.780822;1" dur="14.600000000000001s" repeatCount="indefinite"/>
-    <animateMotion path="M51 85 Q478 14 905 111" keyPoints="0;0;1;1" keyTimes="0;0.722603;0.780822;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
+    <animateMotion path="M51 85 Q470 14 889 111" keyPoints="0;0;1;1" keyTimes="0;0.722603;0.780822;1" calcMode="linear" dur="14.600000000000001s" repeatCount="indefinite"/>
     <g><rect x="-4" y="-4" width="8" height="8" rx="2" class="level-1" /><animateTransform attributeName="transform" type="rotate" values="0;0;180;180" keyTimes="0;0.722603;0.780822;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
   </g>
-  <g data-land-date="2026-12-04"><rect x="899" y="105" width="12" height="12" rx="2" class="level-1" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.780822;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
+  <g data-land-date="2026-12-04"><rect x="883" y="105" width="12" height="12" rx="2" class="level-1" /><animate attributeName="opacity" calcMode="discrete" values="0;1;1" keyTimes="0;0.780822;1" dur="14.600000000000001s" repeatCount="indefinite"/></g>
 <g transform="translate(32 86)" color="var(--mammoth)"><path d="M-16-3q-3 3-3 7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
     <path d="M-12 1h5l-1 9h-4Zm13-1h5l1 10H3Z" class="fur"/>
     <path d="M-17 1v-5c1-5 4-9 10-11 5-2 10-2 14 2 3 1 5 4 5 8v6l-4 3-1 6H2L1 4l-3 1-1-2-3 2-1-2-4 1-1 6h-4l1-7Z" fill="currentColor"/>
