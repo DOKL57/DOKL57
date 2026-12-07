@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="935" height="147" viewBox="0 0 935 147" role="img" aria-labelledby="title desc">
 <title id="title">DOKL57’s GitHub contribution calendar</title>
-<desc id="desc">A woolly mammoth tosses tiles into their dates. 311 GitHub contributions on 62 days from Dec 7, 2025 through Dec 6, 2026.</desc>
+<desc id="desc">A woolly mammoth tosses tiles into their dates. 311 GitHub contributions on 62 days from Dec 8, 2025 through Dec 7, 2026.</desc>
 <style>
 :root{--empty:#e7eae6;--low:#c3d7ca;--mid:#90b6a2;--high:#629981;--max:#316c57;--mammoth:#795543;--fur:#ac8267;--tusk:#f7e5cb;--ink:#515c58;--surface:#fafbf8}
 @media(prefers-color-scheme:dark){:root{--empty:#263137;--low:#3a514c;--mid:#507969;--high:#73a78f;--max:#9acdb4;--mammoth:#b88d71;--fur:#795543;--tusk:#ffedd2;--ink:#a3b0ac;--surface:#191f24}}
@@ -10,7 +10,6 @@ text{font-family:Consolas,monospace;font-size:10px;fill:var(--ink)}
 .level-0{fill:var(--empty)}.level-1{fill:var(--low)}.level-2{fill:var(--mid)}.level-3{fill:var(--high)}.level-4{fill:var(--max)}
 </style>
 <text x="67" y="15">Dec</text><text x="115" y="15">Jan</text><text x="195" y="15">Feb</text><text x="259" y="15">Mar</text><text x="323" y="15">Apr</text><text x="387" y="15">May</text><text x="467" y="15">Jun</text><text x="531" y="15">Jul</text><text x="595" y="15">Aug</text><text x="675" y="15">Sep</text><text x="739" y="15">Oct</text><text x="819" y="15">Nov</text><text x="883" y="15">Dec</text><text x="62" y="50" text-anchor="end" font-size="9">Mon</text><text x="62" y="82" text-anchor="end" font-size="9">Wed</text><text x="62" y="114" text-anchor="end" font-size="9">Fri</text>
-<rect x="67" y="25" width="12" height="12" rx="2" class="level-0" />
 <rect x="67" y="41" width="12" height="12" rx="2" class="level-0" />
 <rect x="67" y="57" width="12" height="12" rx="2" class="level-0" />
 <rect x="67" y="73" width="12" height="12" rx="2" class="level-0" />
@@ -375,6 +374,7 @@ text{font-family:Consolas,monospace;font-size:10px;fill:var(--ink)}
 <rect x="883" y="105" width="12" height="12" rx="2" class="level-0" />
 <rect x="883" y="121" width="12" height="12" rx="2" class="level-0" />
 <rect x="899" y="25" width="12" height="12" rx="2" class="level-0" />
+<rect x="899" y="41" width="12" height="12" rx="2" class="level-0" />
 <g class="still" display="none">
 <rect x="83" y="25" width="12" height="12" rx="2" class="level-1" data-date="2025-12-14"/>
 <rect x="83" y="41" width="12" height="12" rx="2" class="level-1" data-date="2025-12-15"/>
